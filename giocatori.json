@@ -1,0 +1,23 @@
+[
+  {
+    "nome": "Manuel",
+    "cognome": "De Stefano",
+    "squadra": "Juventus",
+    "ruolo": "Attaccante",
+    "numero": 21
+  },
+  {
+    "nome": "Michele",
+    "cognome": "Vallarsa",
+    "squadra": "Milan",
+    "ruolo": "Attaccante",
+    "numero": 10
+  },
+  {
+    "nome": "Sergio",
+    "cognome": "Balestro",
+    "squadra": "Montecchio Maggiore",
+    "ruolo": "Difensore",
+    "numero": 6
+  }
+]
